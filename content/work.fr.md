@@ -8,6 +8,7 @@ draft = false
 
 Voici quelques exemples de projets que j'ai réalisés :
 <ul>
+<li> <a href="https://laurent-clouet.fr/apprendre-polonais/">Polski z Żubrem</a>&nbsp;: une application web pour m'aider à apprendre le polonais</li>
 <li> <a href="https://github.com/laurent35240/google-forms-randomizer">Google Forms Randomizer</a>&nbsp;: une page statique qui prend plusieurs URLs de formulaires Google et redirige aléatoirement les visiteurs vers l'un d'eux — sans serveur ni base de données</li>
 <li> <a href="https://github.com/laurent35240/stop-last-but-not-least">Stop Last But Not Least</a>&nbsp;: un site satirique dédié à la phrase corporate la plus suremployée de tous les temps</li>
 <li> <a href="https://github.com/laurent35240/apero-web-assistants-vocaux">Ma présentation sur les assistants vocaux</a></li>
